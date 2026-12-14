@@ -1,0 +1,42 @@
+{
+  "periods" : [
+    {
+      "business" : "0.67",
+      "charity" : "0.14",
+      "corrects" : false,
+      "label" : "2024",
+      "medicalAndMoving" : "0.21",
+      "source" : "IR-2023-239",
+      "start" : "2024-01-01"
+    },
+    {
+      "business" : "0.70",
+      "charity" : "0.14",
+      "corrects" : false,
+      "label" : "2025",
+      "medicalAndMoving" : "0.21",
+      "source" : "IR-2024-312",
+      "start" : "2025-01-01"
+    },
+    {
+      "business" : "0.725",
+      "charity" : "0.14",
+      "corrects" : false,
+      "label" : "Jan 1 to Jun 30, 2026",
+      "medicalAndMoving" : "0.205",
+      "source" : "IR-2025-128",
+      "start" : "2026-01-01"
+    },
+    {
+      "business" : "0.76",
+      "charity" : "0.14",
+      "corrects" : false,
+      "label" : "Jul 1 to Dec 31, 2026",
+      "medicalAndMoving" : "0.235",
+      "source" : "IR-2026-29",
+      "start" : "2026-07-01"
+    }
+  ],
+  "publishedAt" : "2026-12-14",
+  "version" : 20260701
+}
